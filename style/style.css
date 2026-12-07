@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #222;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 16px 24px;
+    background-color: #24476b;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+header .nav-link {
+    margin-right: 0;
+    padding: 8px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+header .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    text-decoration: none;
+}
+
+header .nav-admin {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+header .form-logout {
+    display: inline;
+    margin: 0;
+}
+
+header .btn-logout {
+    background-color: #d9534f;
+    color: white;
+    font-weight: bold;
+}
+
+header .btn-logout:hover {
+    background-color: #c9302c;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+h1,
+h2,
+h3 {
+    color: #24476b;
+}
+
+a {
+    color: #1d5d91;
+}
+
+button {
+    padding: 8px 12px;
+    color: white;
+    background-color: #336b45;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #285438;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+    margin: 4px 0;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+article {
+    padding: 14px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.comment {
+    margin: 10px 0;
+    padding: 12px;
+    background-color: #f6f6f6;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.pages a {
+    margin: 0 5px;
+}
+
+footer {
+    padding: 16px;
+    color: #666;
+    text-align: center;
+}
+
+.bouton {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
